@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+function myName() {
+  document.getElementById("name").innerHTML = "AYNSTAYN";
+}
+function myFunction() {
+  document.getElementById("demo").innerHTML = "CHRISTINE";
+}
+
+let firstnumber = 10;
+let secondnumber= 10;
+let sum = firstnumber + secondnumber;
+let difference = firstnumber - secondnumber;
+let product = firstnumber * secondnumber
+let quotient = firstnumber / secondnumber
+
+function mySum() {
+      document.getElementById("add").innerHTML = "The sum is " + sum;
+}
+function myDifference() {
+      document.getElementById("minus").innerHTML = "The difference is " + difference;
+}
+function myProduct() {
+      document.getElementById("times").innerHTML = "The pruduct is " + product;
+}
+function myQuotient() {
+      document.getElementById("divide").innerHTML = "The quotient is " + quotient;
+}
+</script>
+</head>
+<h1>SAMPLE JAVASCRIPT</h1>
+
+<p id="demo"> NAME: </p>
+<button type = "button" onclick="myFunction()">Click me!</button>
+
+<p id="name"> SECTION: </p>
+<button type = "button" onclick="myName()">Click me!</button>
+
+<p id="add"> SUM: </p>
+<button type = "button" onclick="mySum()">CALCULATE SUM!</button>
+
+<p id="minus"> DIFFERENCE: </p>
+<button type = "button" onclick="myDifference()">CALCULATE Difference!</button>
+
+<p id="times"> TIMES: </p>
+<button type = "button" onclick="myProduct()">CALCULATE Product!</button>
+
+<p id="divide"> DIVIDE BY: </p>
+<button type = "button" onclick="myQuotient()">CALCULATE Quotient!</button>
+
+</body>
+</html>
+
+<html>
+      <head>
+            <title>Diameter Formulas</title>
+            <script>
+                  function DiameterCircle() {
+                        let radius = document.getElementById("radiusInput").value;
+                        let diamter = 2 * radius;
+                        document.getElementById("demo").innerHTML = "Diameter:" + diameter;  
+                  }
+            </script>
+</head>
+      <body>
+            <h2>Diameter of a Circle</h2>
+            <p>Radius: <Input type="text" id="radiusInput"> </p>
+            <button type="button" onclick="DiameterCircle()">Get Diameter</button>
+
+            <h3>d = 2 r</h3>
+            <p id="demo">Diamter will show here</p>
+            </body>
+</html>
